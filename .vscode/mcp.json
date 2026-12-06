@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "local-web-tools": {
+      "type": "stdio",
+      "command": "D:\\ollama-web\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\ollama-web\\web_server.py"]
+    }
+  }
+}
